@@ -7,12 +7,6 @@ This wiki is the main source of documentation for **developers** working with (o
 ## Setup
 ★[[Getting started Piwidict]] - how to use this library in your project for working with the machine-readable Wiktionary.
 
-## Advanced setup
-
-[[MySQL Workbench]] - how to create the empty SQL-file for the Wiktionary parsed database
-
-[[SQLite]] - how to convert the Wiktionary parsed database (MySQL) into SQLite-file
-
 ## Database
 
 ★[[MRW database structure]] - about the structure of machine-readable Wiktionary database.
