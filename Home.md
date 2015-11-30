@@ -7,6 +7,8 @@ This wiki is the main source of documentation for **developers** working with (o
 ## Setup
 ★[[Getting started Piwidict]] - how to use this library in your project for working with the machine-readable Wiktionary.
 
+[[Install by composer]] how to include this library into your project via composer (packagist)
+
 ## Database
 
 ★[[MRW database structure]] - about the structure of machine-readable Wiktionary database.
