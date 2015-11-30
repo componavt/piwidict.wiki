@@ -21,5 +21,11 @@ Done (top - new, bottom - old):
 Todo:
   * ...
 
+# Misc #
+
+## Packagist ##
+Todo:
+  * Change library to comply with [the Packagist standart](https://packagist.org/)
+
 # See also #
   * [pw_tables](pw_tables)
