@@ -1,4 +1,12 @@
-How to install piwidict via Packagist
+How to install piwidict via Packagist.
+
+# Dependencies #
+Piwidict depends on [cijic/phpmorphy](https://packagist.org/packages/cijic/phpmorphy) library.
+```
+$ cd piwidict
+composer require cijic/phpmorphy 
+```
+
 
 # Install composer #
 
