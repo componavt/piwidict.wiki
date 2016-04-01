@@ -26,7 +26,7 @@ Todo:
 ## Packagist ##
 Todo:
   * Change library to comply with [the Packagist standart](https://packagist.org/)
-  * to write documentation [[Install by composer]] (how to include this library into your project via composer (packagist))
+  * to write documentation [[Install by Composer (Packagist)]] (how to include this library into your project via composer (packagist))
 
 # See also #
   * [pw_tables](pw_tables)
