@@ -26,6 +26,7 @@ Piwidict works with two users in MySQL:
 
 Add users to the MySQL database. Grant privileges at database levels. Open MySQL command-line and run commands:
 ```
+mysql>
 DROP user 'pw_user'@'localhost';
 DROP user 'pw_admin'@'localhost';
 
@@ -34,5 +35,5 @@ CREATE USER 'pw_admin'@'localhost' IDENTIFIED BY 'pass2';
 
 GRANT SELECT ON ruwikt20160210_parsed.* TO pw_user@'%' identified by 'pass1';
 GRANT SELECT, INSERT, UPDATE, CREATE, DROP, INDEX ON ruwikt20160210_parsed.* To 'pw_admin'@'localhost' IDENTIFIED BY 'pass2';
-mysql>FLUSH PRIVILEGES;
+FLUSH PRIVILEGES;
 ```
