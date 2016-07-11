@@ -18,6 +18,21 @@ mysql$ CHARSET binary;
 mysql$ SOURCE /ruwikt20160210_parsed.sql
 ```
 
+### config_password.php  ###
+
+Copy the example [`config_password_example.php`](https://github.com/componavt/piwidict/blob/master/config_password_example.php) file to _config_password.php_ in project folder:
+```
+cp ~/piwidict/config_password_example.php ~/piwidict/config_password.php
+```
+
+Replace 'pass1' and 'pass2' by your passwords:
+```
+$config['user_login']      = 'pw_user';
+$config['user_password']   = 'pass1';
+$config['admin_login']      = 'pw_admin';
+$config['admin_password']   = 'pass2';
+```
+
 ### Grant privilegies ###
 
 Piwidict works with two users in MySQL:
