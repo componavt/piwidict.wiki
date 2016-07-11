@@ -1,8 +1,8 @@
 # Introduction #
 
-How to import the parsed Wiktionary database into local MySQL database. 
+Let's import the parsed Wiktionary database into local MySQL database. 
 
-How to access to this database from PHP-code.
+And provide an access to this database from PHP-code.
 
 ## MySQL ##
 Download the latest file with database from [Wikokit](http://whinger.krc.karelia.ru/soft/wikokit/index.html). Select Russian Wiktionary or English Wiktionary. Unzip it, e.g. to:
