@@ -9,7 +9,6 @@ Download the latest file with database from [Wikokit](http://whinger.krc.karelia
 ```
 /ruwikt20160210_parsed.sql
 ```
-
 ```
 $ mysql -u root -p
 mysql$ CREATE DATABASE ruwikt20160210_parsed;
