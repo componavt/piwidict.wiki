@@ -19,6 +19,8 @@ mysql$ SOURCE /ruwikt20160210_parsed.sql
 
 ### config_password.php  ###
 
+Open the folder `piwidict/src/examples`.
+
 Copy the example [`config_password_example.php`](https://github.com/componavt/piwidict/blob/master/config_password_example.php) file to _config_password.php_ in project folder:
 ```
 cp ~/piwidict/config_password_example.php ~/piwidict/config_password.php
