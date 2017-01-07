@@ -21,9 +21,9 @@ mysql$ SOURCE /ruwikt20160210_parsed.sql
 
 Open the folder `piwidict/src/examples`.
 
-Copy the example [`config_password_example.php`](https://github.com/componavt/piwidict/blob/master/config_password_example.php) file to _config_password.php_ in project folder:
+Copy the example [`config_password_example.php`](https://github.com/componavt/piwidict/blob/master/src/examples/config_password_example.php) file to _config_password.php_ in the same folder `piwidict/src/examples`:
 ```
-cp ~/piwidict/config_password_example.php ~/piwidict/config_password.php
+cp ~/piwidict/src/examples/config_password_example.php ~/piwidict/src/examples/config_password.php
 ```
 
 Replace 'pass1' and 'pass2' by your passwords:
