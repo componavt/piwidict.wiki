@@ -53,3 +53,9 @@ GRANT SELECT ON ruwikt20160210_parsed.* TO pw_user@'localhost' identified by 'pa
 GRANT SELECT, INSERT, UPDATE, CREATE, DROP, INDEX ON ruwikt20160210_parsed.* To 'pw_admin'@'localhost' IDENTIFIED BY 'pass2';
 FLUSH PRIVILEGES;
 ```
+
+# Composer #
+Class map generation:
+```
+composer dump-autoload --optimize
+```
