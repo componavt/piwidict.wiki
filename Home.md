@@ -12,6 +12,7 @@ This wiki is the main source of documentation for **developers** working with (o
 ## Database
 
 ★[[MRW database structure]] - about the structure of machine-readable Wiktionary database.
+*[File wikt_parsed_empty_sql](https://github.com/componavt/wikokit/wiki/File-wikt_parsed_empty_sql) ‒ Wikokit Machine-readable database schema.
 
 ## Examples
 
