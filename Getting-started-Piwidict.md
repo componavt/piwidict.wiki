@@ -5,6 +5,13 @@ Let's import the parsed Wiktionary database into local MySQL database.
 And let's provide an access to this database from PHP-code.
 
 ## MySQL ##
+
+Create root password in MySQL:
+```
+sudo mysql -u root
+mysql$ ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
+```
+
 Download the latest file with database from [Wikokit](http://whinger.krc.karelia.ru/soft/wikokit/index.html). Select Russian Wiktionary or English Wiktionary. Unzip it, e.g. to:
 ```
 /ruwikt20160210_parsed.sql
